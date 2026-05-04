@@ -1,27 +1,23 @@
-mod.id = "modtemplate"
-mod.name = "Mod Template"
-mod.group = "com.example"
+mod.id = "lizard_doggo"
+mod.name = "Lizard Doggo"
+mod.group = "net.rotgruengelb"
 mod.version = "0.1.0"
-mod.channel_tag = "-alpha.2"
-mod.description = "Example Description"
-mod.authors = ["AuthorName", "AnotherAuthorName"]
-mod.contributors = ["ContributorName", "AnotherContributorName"]
-mod.inception_year = "2025"
+mod.channel_tag = "-alpha.1"
+mod.description = "Adds the cute Lizard Doggo pet from the 2024 video game Satisfactory to Minecraft."
+mod.authors = ["rotgruengelb"]
+mod.contributors = []
+mod.inception_year = "2026"
 mod.license.name = "MIT"
 mod.license.url = "https://opensource.org/licenses/MIT"
 mod.license.dist = "repo"
-mod.sources_url = "https://github.com/rotgruengelb/stonecutter-mod-template"
-mod.homepage_url = "https://github.com/rotgruengelb/stonecutter-mod-template"
-mod.issues_url = "https://github.com/rotgruengelb/stonecutter-mod-template/issues"
-mod.discord_url = "https://discord.gg/aunYJB4wz9"
+mod.sources_url = "https://github.com/rotgruengelb/doggo-lizard"
+mod.homepage_url = "https://github.com/rotgruengelb/doggo-lizard"
+mod.issues_url = "https://github.com/rotgruengelb/doggo-lizard/issues"
+mod.discord_url = ""
 [[mod.pom.developers]]
-id = "authorname"
-name = "AuthorName"
-url = "https://github.com/ghost"
-[[mod.pom.developers]]
-id = "anotherauthorname"
-name = "AnotherAuthorName"
-url = "https://github.com/ghost"
+id = "rotgruengelb"
+name = "rotgruengelb"
+url = "https://github.com/rotgruengelb"
 
 [fabric]
 deps.fabric-loader = "0.19.2"

@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.neoforge;
+package net.rotgruengelb.lizard_doggo.platform.neoforge;
 
 //? neoforge {
 
-/*import com.example.modtemplate.event.ExampleEventHandler; // sample_content
+/*import net.rotgruengelb.lizard_doggo.event.ExampleEventHandler; // sample_content
 import net.minecraft.server.level.ServerPlayer; // sample_content
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;

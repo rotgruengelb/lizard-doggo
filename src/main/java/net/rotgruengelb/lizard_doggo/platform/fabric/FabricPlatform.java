@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.fabric;
+package net.rotgruengelb.lizard_doggo.platform.fabric;
 
 //? fabric {
 
-import com.example.modtemplate.platform.Platform;
+import net.rotgruengelb.lizard_doggo.platform.Platform;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class FabricPlatform implements Platform {

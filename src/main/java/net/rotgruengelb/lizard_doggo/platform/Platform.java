@@ -1,4 +1,4 @@
-package com.example.modtemplate.platform;
+package net.rotgruengelb.lizard_doggo.platform;
 
 public interface Platform {
 	boolean isModLoaded(String modId);

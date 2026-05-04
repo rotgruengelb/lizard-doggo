@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.neoforge;
+package net.rotgruengelb.lizard_doggo.platform.neoforge;
 
 //? neoforge {
 
-/*import com.example.modtemplate.ModTemplate;
+/*import net.rotgruengelb.lizard_doggo.ModTemplate;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;

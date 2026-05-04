@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.neoforge;
+package net.rotgruengelb.lizard_doggo.platform.neoforge;
 
 //? neoforge {
 
-/*import com.example.modtemplate.platform.Platform;
+/*import net.rotgruengelb.lizard_doggo.platform.Platform;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLLoader;
 import net.neoforged.fml.loading.VersionInfo;

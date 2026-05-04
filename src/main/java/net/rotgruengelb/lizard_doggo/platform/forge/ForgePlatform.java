@@ -1,8 +1,8 @@
-package com.example.modtemplate.platform.forge;
+package net.rotgruengelb.lizard_doggo.platform.forge;
 
 //? forge {
 
-/*import com.example.modtemplate.platform.Platform;
+/*import net.rotgruengelb.lizard_doggo.platform.Platform;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.loading.FMLLoader;
 
